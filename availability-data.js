@@ -208,7 +208,7 @@
       "start": "2026-11-29",
       "end": "2026-11-30",
       "status": "booked",
-      "rentalState": "Booked",
+      "rentalState": "Out",
       "precision": "Timed",
       "startAt": "2026-11-29T12:00:00-08:00",
       "endAt": "2026-11-30T12:00:00-08:00"
