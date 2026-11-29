@@ -204,6 +204,14 @@
       "endAt": "2026-11-28T18:00:00-08:00"
     },
     {
+      "trailer": "26 Deck Trailer",
+      "start": "2026-11-29",
+      "end": "2026-11-29",
+      "status": "completed",
+      "rentalState": "Returned",
+      "precision": "3-hour rental; exact times not provided"
+    },
+    {
       "trailer": "23 Deck Trailer",
       "start": "2026-11-29",
       "end": "2026-11-30",
