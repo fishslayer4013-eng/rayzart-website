@@ -230,6 +230,16 @@
       "precision": "Timed",
       "startAt": "2026-12-01T10:00:00-08:00",
       "endAt": "2026-12-02T10:00:00-08:00"
+    },
+    {
+      "trailer": "26 Dump Trailer",
+      "start": "2026-12-01",
+      "end": "2026-12-02",
+      "status": "booked",
+      "rentalState": "Booked",
+      "precision": "Timed",
+      "startAt": "2026-12-01T08:40:00-08:00",
+      "endAt": "2026-12-02T08:40:00-08:00"
     }
   ]
 };
