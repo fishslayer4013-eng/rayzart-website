@@ -236,10 +236,10 @@
       "start": "2026-12-01",
       "end": "2026-12-02",
       "status": "booked",
-      "rentalState": "Booked",
+      "rentalState": "Out",
       "precision": "Timed",
-      "startAt": "2026-12-01T08:40:00-08:00",
-      "endAt": "2026-12-02T08:40:00-08:00"
+      "startAt": "2026-12-01T09:00:00-08:00",
+      "endAt": "2026-12-02T10:00:00-08:00"
     },
     {
       "trailer": "23 Deck Trailer",
