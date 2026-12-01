@@ -1,6 +1,6 @@
 (function () {
   const data = {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "timeZone": "America/Los_Angeles",
   "version": 2,
   "bookings": [
@@ -215,8 +215,8 @@
       "trailer": "23 Deck Trailer",
       "start": "2026-11-29",
       "end": "2026-11-30",
-      "status": "booked",
-      "rentalState": "Out",
+      "status": "completed",
+      "rentalState": "Returned",
       "precision": "Timed",
       "startAt": "2026-11-29T12:00:00-08:00",
       "endAt": "2026-11-30T12:00:00-08:00"
