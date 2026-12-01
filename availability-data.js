@@ -270,6 +270,36 @@
       "precision": "Timed",
       "startAt": "2026-12-02T12:00:00-08:00",
       "endAt": "2026-12-06T18:00:00-08:00"
+    },
+    {
+      "trailer": "23 Deck Trailer",
+      "start": "2026-12-15",
+      "end": "2026-12-24",
+      "status": "booked",
+      "rentalState": "Hold",
+      "precision": "Timed",
+      "startAt": "2026-12-15T00:00:00-08:00",
+      "endAt": "2026-12-25T00:00:00-08:00"
+    },
+    {
+      "trailer": "26 Deck Trailer",
+      "start": "2026-12-15",
+      "end": "2026-12-24",
+      "status": "booked",
+      "rentalState": "Hold",
+      "precision": "Timed",
+      "startAt": "2026-12-15T00:00:00-08:00",
+      "endAt": "2026-12-25T00:00:00-08:00"
+    },
+    {
+      "trailer": "26 Dump Trailer",
+      "start": "2026-12-15",
+      "end": "2026-12-24",
+      "status": "booked",
+      "rentalState": "Hold",
+      "precision": "Timed",
+      "startAt": "2026-12-15T00:00:00-08:00",
+      "endAt": "2026-12-25T00:00:00-08:00"
     }
   ]
 };
