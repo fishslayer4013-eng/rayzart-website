@@ -1,6 +1,6 @@
 (function () {
   const data = {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "timeZone": "America/Los_Angeles",
   "version": 2,
   "bookings": [
@@ -235,8 +235,8 @@
       "trailer": "26 Dump Trailer",
       "start": "2026-12-01",
       "end": "2026-12-02",
-      "status": "booked",
-      "rentalState": "Out",
+      "status": "completed",
+      "rentalState": "Returned",
       "precision": "Timed",
       "startAt": "2026-12-01T09:00:00-08:00",
       "endAt": "2026-12-02T10:00:00-08:00"
