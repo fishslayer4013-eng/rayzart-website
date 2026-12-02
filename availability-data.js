@@ -225,10 +225,10 @@
       "trailer": "23 Deck Trailer",
       "start": "2026-12-01",
       "end": "2026-12-02",
-      "status": "booked",
-      "rentalState": "Booked",
+      "status": "completed",
+      "rentalState": "Returned",
       "precision": "Timed",
-      "startAt": "2026-12-01T10:00:00-08:00",
+      "startAt": "2026-12-01T16:00:00-08:00",
       "endAt": "2026-12-02T10:00:00-08:00"
     },
     {
